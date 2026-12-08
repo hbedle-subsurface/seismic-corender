@@ -74,10 +74,15 @@ Tick **Inline**, **Crossline** and **Time slice** in any combination. **Vertical
 - **Separate or shared range** (advanced tool). For volumes of the same kind, such as spectral components, choose
   **one shared range for all**, so a component with less energy stays dimmer instead of being
   stretched to look as strong as the others.
-- **Range from the slice or the whole volume.** By default each slice gets its own 1–99 % range, which clips the
-  extreme 1 % at each end so a few outliers don't wash out the colours. In the advanced tool you can switch
-  the default to the true minimum to maximum, a range you set by hand is kept from slice to slice, and
-  **Reset to default** or **Reset all ranges** puts things back.
+- **Where the range comes from.** In the advanced tool each volume's 1–99 % range comes from the
+  **whole volume** by default, so colours stay the same from slice to slice; the 1–99 % clips the extreme
+  1 % at each end so a few outliers don't wash out the colours. You can also take it from the **cropped
+  zone** (all its slices: crop in time to set an interval) or from **the slice on screen** (re-stretched on
+  every slice, for a quick look). You can switch the default to the true minimum to maximum, a range you
+  set by hand is kept from slice to slice, and **Reset to default** or **Reset all ranges** puts things back.
+- **Histograms** (advanced tool) show the whole volume's values by default, on a linear scale; tick
+  **Histogram heights on a log scale** to lift the thin tails. Dead or zero-filled traces are left out of
+  the histograms and the ranges.
 - **Transparency.** In the advanced tool, any volume can have a see-through range, shown as dashed
   blue lines on its histogram. You can see through those parts to the panels behind in 3D.
 - **North arrow and scale bar** (advanced tool) come from the X/Y coordinates in the trace headers. These are map-grid
@@ -115,7 +120,10 @@ Full list, references and licences: [open-source credits](https://hbedle-subsurf
 ## Versions
 
 - **Simple V5.1:** `SEGY_Corender_simple_V5.1.html`
-- **Advanced V6.4.3:** `SEGY_co-render_advanced_V6.4.3.html`. It adds the 3D view, transparency (a range
+- **Advanced V6.5:** `SEGY_co-render_advanced_V6.5.html`. New in 6.5: ranges and histograms from the whole
+  volume by default (or the cropped zone, or the slice on screen), linear or log histogram heights, dead or
+  zero-filled traces left out of the histograms and ranges, round numbers on the axes in 2D and 3D, and a
+  scale bar whose labels no longer overlap when it is short. Like V6.4.3 before it, it has the 3D view, transparency (a range
   around zero or both extremes), north arrow, scale bar, vertical stretch, the shared-range option, easier
   3D navigation, a colour key you can hide, reset buttons for the ranges, 2D zoom and hover readout, cropping (in 2D and 3D) and an enlarged view.
 
